@@ -10,7 +10,9 @@ const groups = [
   { name: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "Astro", "Tailwind CSS", "Accessible UI"] },
   { name: "Backend", items: ["Node.js", "NestJS", "Express.js", "REST APIs", "Python", "Authentication"] },
   { name: "Data & quality", items: ["PostgreSQL", "SQL", "Database Design", "Testing", "Debugging", "Code Review"] },
-  { name: "Engineering", items: ["C++", "C#", "Git", "System Design", "Technical Documentation"] },\n  { name: "Blockchain", items: ["Solidity", "Ethereum", "Smart Contracts", "Hardhat", "Ethers.js", "Web3.js"] },\n  { name: "AI & model training", items: ["PyTorch", "TensorFlow", "Hugging Face", "Jupyter", "NumPy", "Pandas", "Dataset Annotation", "LLM Evaluation", "Prompt Engineering"] }
+  { name: "Engineering", items: ["C++", "C#", "Git", "System Design", "Technical Documentation"] },
+  { name: "Blockchain", items: ["Solidity", "Ethereum", "Smart Contracts", "Hardhat", "Ethers.js", "Web3.js"] },
+  { name: "AI & model training", items: ["PyTorch", "TensorFlow", "Hugging Face", "Jupyter", "NumPy", "Pandas", "Dataset Annotation", "LLM Evaluation", "Prompt Engineering"] }
 ];
 const skillIcons: Record<string, string> = {
   "React": "devicon-react-original", "Next.js": "devicon-nextjs-original", "TypeScript": "devicon-typescript-plain",
@@ -20,7 +22,12 @@ const skillIcons: Record<string, string> = {
   "Authentication": "devicon-oauth-plain", "PostgreSQL": "devicon-postgresql-plain", "SQL": "devicon-azuresqldatabase-plain",
   "Database Design": "devicon-mysql-plain", "Testing": "devicon-jest-plain", "Debugging": "devicon-vscode-plain",
   "Code Review": "devicon-github-original", "C++": "devicon-cplusplus-plain", "C#": "devicon-csharp-plain",
-  "Git": "devicon-git-plain", "System Design": "devicon-architecture-plain", "Technical Documentation": "devicon-markdown-original",\n  "Solidity": "devicon-solidity-plain", "Ethereum": "devicon-ethereum-original", "Smart Contracts": "devicon-solidity-plain",\n  "Hardhat": "devicon-hardhat-plain", "Ethers.js": "devicon-javascript-plain", "Web3.js": "devicon-javascript-plain",\n  "PyTorch": "devicon-pytorch-original", "TensorFlow": "devicon-tensorflow-original", "Hugging Face": "devicon-python-plain",\n  "Jupyter": "devicon-jupyter-plain", "NumPy": "devicon-numpy-plain", "Pandas": "devicon-pandas-plain",\n  "Dataset Annotation": "devicon-dataspell-plain", "LLM Evaluation": "devicon-python-plain", "Prompt Engineering": "devicon-openai-plain"
+  "Git": "devicon-git-plain", "System Design": "devicon-architecture-plain", "Technical Documentation": "devicon-markdown-original",
+  "Solidity": "devicon-solidity-plain", "Ethereum": "devicon-ethereum-original", "Smart Contracts": "devicon-solidity-plain",
+  "Hardhat": "devicon-hardhat-plain", "Ethers.js": "devicon-javascript-plain", "Web3.js": "devicon-javascript-plain",
+  "PyTorch": "devicon-pytorch-original", "TensorFlow": "devicon-tensorflow-original", "Hugging Face": "devicon-python-plain",
+  "Jupyter": "devicon-jupyter-plain", "NumPy": "devicon-numpy-plain", "Pandas": "devicon-pandas-plain",
+  "Dataset Annotation": "devicon-dataspell-plain", "LLM Evaluation": "devicon-python-plain", "Prompt Engineering": "devicon-openai-plain"
 };
 
 export default function Home() {
