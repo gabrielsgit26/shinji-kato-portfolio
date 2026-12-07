@@ -41,3 +41,34 @@
 .status-dot{width:6px;height:6px;border-radius:50%;background:#c5f36a;box-shadow:0 0 9px #c5f36a66}
 @media(max-width:980px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.project p{min-height:0}}
 @media(max-width:620px){.projects{grid-template-columns:1fr;gap:16px}.project-info{padding:20px 19px 0}.project-preview{aspect-ratio:1.6/1}.project p{min-height:0}.project{padding-bottom:22px}}
+
+
+/* Skills grid balance: keep skill tiles in a deliberate three-column rhythm */
+.skill-icons{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+.skill-icon-item{
+  min-width:0;
+  min-height:68px;
+  padding:10px 12px;
+}
+.skill-icon-item>span:last-child{
+  overflow-wrap:anywhere;
+}
+@media(max-width:520px){
+  .skill-icons{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+  }
+  .skill-icon-item{
+    min-height:62px;
+    padding:9px;
+    font-size:10px;
+  }
+}
+@media(max-width:360px){
+  .skill-icons{
+    grid-template-columns:1fr;
+  }
+}
